@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  AyahLockWidget Entitlements
+  The App Group ID MUST match across:
+  1. Runner.entitlements (main app)
+  2. This file (widget extension)
+  3. AppGroupService.dart (Flutter)
+  4. AppGroupStorage.swift (native)
+-->
+<plist version="1.0">
+<dict>
+    <key>com.apple.security.application-groups</key>
+    <array>
+        <string>group.com.ayahlock.shared</string>
+    </array>
+</dict>
+</plist>
